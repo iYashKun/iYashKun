@@ -5,38 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Loading...</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: #FFF8E7;
-            overflow: hidden;
-            flex-direction: column;
-        }
-
-        .loader-container {
-            width: 150px;
-            height: 150px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-top: auto;
-            margin-bottom: 40px;
-        }
-
-        .loader-container video {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            border-radius: 20px;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #FFF8E7; overflow: hidden; flex-direction: column; }
+        .loader-container { width: 150px; height: 150px; display: flex; align-items: center; justify-content: center; margin-top: auto; }
+        .loader-container video { width: 100%; height: 100%; object-fit: contain; border-radius: 20px; }
+        .bottom-line { width: 70%; height: 4px; background: #000000; border-radius: 999px; margin-bottom: 40px; margin-top: 0; }
     </style>
 </head>
 <body>
@@ -45,5 +18,6 @@
             <source src="https://raw.githubusercontent.com/iYashKun/iYashKun/master/.github/ae9f93ab-e740-429e-b711-39c5acd35dfe.webm" type="video/webm">
         </video>
     </div>
+    <div class="bottom-line"></div>
 </body>
 </html>
